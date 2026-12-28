@@ -4,7 +4,7 @@ The `facility-dotnet-package-workflows` convention manages GitHub Actions workfl
 
 ## Behavior
 
-The convention writes `.github/workflows/ci.yml`, `.github/workflows/copilot-setup-steps.yml`, and `.github/workflows/apply-repo-conventions.yml` from published templates. It is intended for repositories that can restore, build, test, and package on Ubuntu, Windows, and macOS.
+The convention writes `.github/workflows/ci.yml`, `.github/workflows/copilot-setup-steps.yml`, and `.github/workflows/apply-repo-conventions.yml` from published templates. It is intended for repositories that can restore, build, test, and package on Ubuntu and Windows.
 
 When a workflow template includes a `cron` expression with minute `0`, the convention writes a random minute between `1` and `59` inclusive instead. Minute-only cron differences are treated as equivalent during comparison, so re-running the convention does not rewrite workflows just to change that randomized minute.
 
